@@ -1,0 +1,1 @@
+![Samsung HbbPlayer debug mode explanation](https://github.com/Samsung/HbbPlayer/blob/master/screenshot2.jpg)
